@@ -1,16 +1,58 @@
-# React + Vite
+# FileGuard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+FileGuard is a personal frontend project built to practice and improve my skills in React and Tailwind CSS.
 
-Currently, two official plugins are available:
+The main focus of this project was building a modern, responsive user interface while reinforcing fundamental frontend concepts through hands-on practice, experimentation, and repeated implementation of different layouts and components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Goals
 
-## React Compiler
+- Improve my understanding of React components and state management.
+- Practice Tailwind CSS utility classes and responsive design.
+- Build reusable UI components.
+- Work with Flexbox and CSS Grid layouts.
+- Improve spacing, typography, colors, and visual consistency.
+- Practice handling file uploads and browser-based file processing.
+- Gain experience building a complete multi-page React application.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- **File Scanner** – Upload files and generate SHA-256 hashes.
+- **File Metadata** – Display basic information about uploaded files.
+- **Integrity Verification** – Compare SHA-256 hashes to check file integrity.
+- **Scan History** – Store and manage previous scans using LocalStorage.
+- **Responsive Design** – Layout optimized for desktop and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+
+- React
+- JavaScript
+- Tailwind CSS
+- Vite
+- React Router
+- Lucide React
+- Web Crypto API
+- LocalStorage
+
+## What I Practiced
+
+Throughout this project, I focused on repeatedly applying and improving my knowledge of:
+
+- React components and props
+- React Hooks (`useState`, `useEffect`)
+- Conditional rendering
+- Event handling
+- Tailwind CSS utility classes
+- Responsive breakpoints
+- Flexbox and Grid
+- Component-based architecture
+- Working with browser APIs
+
+## Privacy
+
+FileGuard processes files directly in the browser. File contents are not uploaded to an external server.
+
+**Note:** SHA-256 hashing is used to verify file integrity. It does not detect viruses or malware.
+
+## Status
+
+This project was built as a learning experience and as part of my frontend development portfolio.

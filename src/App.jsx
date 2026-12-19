@@ -2,6 +2,8 @@ import { useState } from 'react'
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import Scanner from './pages/Scanner'
+import Footer from './components/Footer'
+import History from './pages/History'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 
 
@@ -18,6 +20,7 @@ function App() {
           <Route path="/history" element={<History />} />
         </Routes>
       </div>
+      <Footer />
     </Router>
     </>
   )
